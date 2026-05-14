@@ -234,6 +234,8 @@ env/
 .idea/
 
 # Data
+# Default: ignore all contents under data/.
+# Exceptions: .gitkeep markers, and the RAG corpus manifest.
 data/raw/*
 data/processed/*
 data/documents/*
@@ -242,6 +244,7 @@ data/eval/*
 !data/processed/.gitkeep
 !data/documents/.gitkeep
 !data/eval/.gitkeep
+!data/documents/manifest.json
 
 # Notebooks
 .ipynb_checkpoints/
